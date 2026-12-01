@@ -7,6 +7,7 @@ export interface Env {
 	 * Binding for the Workers AI API.
 	 */
 	AI: Ai;
+  APP_TOKEN?: string;
 
 	/**
 	 * Binding for static assets.
